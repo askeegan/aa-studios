@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A&amp;A STUDIOS</title>
-<meta name="description" content="A&amp;A STUDIOS builds beautiful brands in Bali. Parent company of ARQUI STUDIO.">
+<meta name="description" content="A&amp;A STUDIOS invests in boutique villas across Bali. Le Mansion &amp; Coco Residence. Invest with us or book a stay.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -51,13 +51,6 @@
   .pill:hover { background: var(--ink); color: var(--cream); border-color: var(--ink); }
   .on-dark .pill:hover { background: var(--bone); color: var(--ink); border-color: var(--bone); }
 
-  /* ARQUI wordmark as a mask so it takes any colour */
-  .wm {
-    display: block; aspect-ratio: 1320 / 450; background: currentColor;
-    -webkit-mask: url(arqui-wordmark.png) left center / contain no-repeat;
-            mask: url(arqui-wordmark.png) left center / contain no-repeat;
-  }
-
   /* ---------- header ---------- */
   header .wrap {
     display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
@@ -102,15 +95,15 @@
   /* ---------- image reveal: rises from the bottom as it enters the screen ---------- */
   /* The wrapper slides up; the image inside wipes open from the bottom.
      The clip sits on the inner image so the wrapper stays measurable for the scroll trigger. */
-  [data-reveal].armed { transform: translateY(60px); }
+  [data-reveal].armed { transform: translateY(40px); }
   [data-reveal].armed > img { clip-path: inset(100% 0 0 0); }
   [data-reveal].armed.in {
     transform: none;
-    transition: transform 1.2s cubic-bezier(.77,0,.18,1) var(--d, 0s);
+    transition: transform .8s cubic-bezier(.22,.8,.2,1) var(--d, 0s);
   }
   [data-reveal].armed.in > img {
     clip-path: inset(0 0 0 0);
-    transition: clip-path 1.2s cubic-bezier(.77,0,.18,1) var(--d, 0s), transform .6s cubic-bezier(.2,.7,.2,1);
+    transition: clip-path .8s cubic-bezier(.22,.8,.2,1) var(--d, 0s), transform .6s cubic-bezier(.2,.7,.2,1);
   }
 
   /* ---------- marquee ---------- */
@@ -146,12 +139,12 @@
   .about .pill { margin-top: 32px; }
   .wave { display: block; background: var(--cream); width: 100%; height: clamp(50px, 8vw, 120px); margin-bottom: -1px; }
 
-  /* ---------- arqui ---------- */
-  .arqui .wrap { padding-top: clamp(80px, 10vw, 140px); padding-bottom: clamp(80px, 10vw, 140px); }
-  .arqui .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
-  .arqui .wm { width: min(560px, 100%); color: var(--ink); }
-  .arqui h2 { font: 600 clamp(30px, 3.4vw, 48px)/1.08 var(--serif); letter-spacing: -.025em; margin-top: 36px; max-width: 22ch; }
-  .arqui .intro { margin-top: 22px; max-width: 58ch; font-size: clamp(16px, 1.3vw, 18px); }
+  /* ---------- property ---------- */
+  .property .wrap { padding-top: clamp(80px, 10vw, 140px); padding-bottom: clamp(80px, 10vw, 140px); }
+  .property .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+  .property .prop-name { font: 300 clamp(40px, 5.4vw, 80px)/1 var(--serif); letter-spacing: -.03em; margin: 0; max-width: 14ch; }
+  .property h2:not(.prop-name) { font: 600 clamp(30px, 3.4vw, 48px)/1.08 var(--serif); letter-spacing: -.025em; margin-top: 36px; max-width: 22ch; }
+  .property .intro { margin-top: 22px; max-width: 58ch; font-size: clamp(16px, 1.3vw, 18px); }
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); margin-top: clamp(48px, 6vw, 80px); }
   .card { display: block; }
   .card .ph { overflow: hidden; }
@@ -203,9 +196,9 @@
     <nav aria-label="Main">
       <a class="on" href="#top">Home</a>
       <a href="#about">About</a>
-      <a href="#arqui">ARQUI</a>
+      <a href="#property">Property</a>
     </nav>
-    <a class="pill" href="https://arquistudio.co/" target="_blank" rel="noopener">Visit ARQUI &rarr;</a>
+    <a class="pill" href="https://www.airbnb.com/rooms/1257587183745083776" target="_blank" rel="noopener">Book the villa &rarr;</a>
   </div>
 </header>
 
@@ -214,18 +207,18 @@
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="kicker">building <em>beautiful</em></span>
-      <h1 class="big">BRANDS</h1>
+      <span class="kicker">investing in <em>beautiful</em></span>
+      <h1 class="big">HOMES</h1>
       <svg class="swoosh" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true">
         <path pathLength="1" d="M6 52 C 220 30, 460 22, 640 26 S 900 30, 994 18" fill="none" stroke-width="16" stroke-linecap="round"/>
         <path pathLength="1" d="M300 60 C 480 40, 700 34, 980 36" fill="none" stroke-width="10" stroke-linecap="round" opacity=".7"/>
       </svg>
       <span class="in-bali">IN BALI</span>
-      <p class="sub">Identities that tell your story.<br>Websites that convert.<br>Intelligence that keeps you growing.</p>
-      <a class="pill" href="#arqui">Meet our agency &rarr;</a>
+      <p class="sub">Le Mansion &amp; Coco Residence.<br>Seseh, five minutes from the beach.<br>Stay with us, or invest with us.</p>
+      <a class="pill" href="#property">Invest with us &rarr;</a>
     </div>
     <div class="hero-img" data-reveal>
-      <img src="img/hero.jpg" alt="A portrait in motion blur, in soft black and white" fetchpriority="high">
+      <img src="img/hero.jpg" alt="Le Mansion at dusk: white facade with arched black windows over a green-tiled pool" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -233,13 +226,13 @@
 <section class="belief" aria-label="What we believe">
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Brands with beauty, soul <em>&amp;</em> strategy.</span>
-      <span>Brands with beauty, soul <em>&amp;</em> strategy.</span>
+      <span>Homes with beauty, soul <em>&amp;</em> return.</span>
+      <span>Homes with beauty, soul <em>&amp;</em> return.</span>
     </div>
   </div>
   <div class="wrap">
-    <p>We build brands that feel good, look sharp and actually sell. Strategy first, then the craft. No noise, no templates.</p>
-    <div class="nb" data-reveal><img src="img/notebook.jpg" alt="An ARQUI notebook held in front of a face"></div>
+    <p>Calm design, honest materials and a location people come back to. Homes like these make good stays, and good investments.</p>
+    <div class="nb" data-reveal><img src="img/pool.jpg" alt="Long lap pool beside the villa, lined with tropical plants"></div>
   </div>
 </section>
 
@@ -248,9 +241,9 @@
     <div class="two-col">
       <span class="label">About A&amp;A STUDIOS</span>
       <div>
-        <h2>Two founders, one studio, and every brand we build.</h2>
-        <p>A&amp;A STUDIOS is the company behind ARQUI STUDIO. We're a senior, hands-on team with European roots, based in Bali and working worldwide.</p>
-        <p>Branding, Shopify stores, content and growth, all under one roof. We're not a faceless agency. We're <em>personal</em>, present and in it with you from the first call to launch day.</p>
+        <h2>Two founders, one studio, and homes worth sharing.</h2>
+        <p>A&amp;A STUDIOS is a Bali based studio with European roots. We invest in boutique property across Bali, from Uluwatu and Jimbaran to Canggu, Seseh and Ubud, and open the door for others to do the same.</p>
+        <p>Whether you're looking for a place to stay or a place to <em>invest</em>, we'll show you around.</p>
         <a class="pill" href="https://calendly.com/anna-arquistudio/30min" target="_blank" rel="noopener">Chat to us &rarr;</a>
       </div>
     </div>
@@ -260,50 +253,49 @@
   </svg>
 </section>
 
-<section class="arqui" id="arqui">
+<section class="property" id="property">
   <div class="wrap">
     <div class="two-col">
-      <span class="label">Our agency</span>
+      <span class="label">The property</span>
       <div>
         <div class="head">
-          <span class="wm" role="img" aria-label="ARQUI"></span>
-          <a class="pill" href="https://arquistudio.co/" target="_blank" rel="noopener">arquistudio.co &rarr;</a>
+          <h2 class="prop-name">Le Mansion <em>&amp;</em> Coco Residence</h2>
+          <a class="pill" href="https://www.airbnb.com/rooms/1257587183745083776" target="_blank" rel="noopener">Book on Airbnb &rarr;</a>
         </div>
-        <h2>We don't just design brands. We <em>arquitect</em> them.</h2>
-        <p class="intro">ARQUI STUDIO is our branding, growth and intelligence agency. Human imagination and AI working together on identities, brand worlds and digital experiences.</p>
+        <p class="intro">A private four bedroom villa and a collection of one bedroom residences around a shared pool, in a quiet pocket of Seseh between Canggu and Tanah Lot.</p>
       </div>
     </div>
 
     <div class="cards">
-      <a class="card" href="https://arquistudio.co/" target="_blank" rel="noopener">
-        <div class="ph" data-reveal><img src="img/sprints.jpg" alt="Runner by a city river, in black and white" loading="lazy"></div>
-        <h3>Sprints</h3>
-        <p>Brand architecture, landing pages, 1-day AI websites and email foundations, done in focused sprints.</p>
+      <a class="card" href="https://www.airbnb.com/rooms/1257587183745083776" target="_blank" rel="noopener">
+        <div class="ph" data-reveal><img src="img/mansion.jpg" alt="Le Mansion courtyard with pool, sun loungers and parasol"></div>
+        <h3>Le Mansion</h3>
+        <p>Four bedrooms, a private pool and room for eight. Available to rent now on Airbnb.</p>
       </a>
-      <a class="card" href="https://arquistudio.co/" target="_blank" rel="noopener">
-        <div class="ph" data-reveal><img src="img/experiences.jpg" alt="A brand board clipped into an open envelope" loading="lazy"></div>
-        <h3>Experiences</h3>
-        <p>Full brand and digital transformations: strategic identity, premium websites, ecommerce.</p>
+      <a class="card" href="https://www.airbnb.com/rooms/1361251884354490223" target="_blank" rel="noopener">
+        <div class="ph" data-reveal><img src="img/coco.jpg" alt="Coco Residence: white arched building around a shared pool"></div>
+        <h3>Coco Residence</h3>
+        <p>One bedroom residences with daily housekeeping, for short stays and longer ones.</p>
       </a>
-      <a class="card" href="https://arquistudio.co/" target="_blank" rel="noopener">
-        <div class="ph" data-reveal><img src="img/intelligence.jpg" alt="Poster with large black AI letters" loading="lazy"></div>
-        <h3>Intelligence</h3>
-        <p>Monthly AI workflows, content production, CRM automation and ongoing creative support.</p>
+      <a class="card" href="#invest">
+        <div class="ph" data-reveal><img src="img/invest.jpg" alt="Aerial view of the oval pool with a sunken lounge"></div>
+        <h3>Invest with us</h3>
+        <p>Interested in a stake in Bali property? Book a call and we'll talk you through it.</p>
       </a>
     </div>
   </div>
 </section>
 
-<section class="cta" aria-label="Start a project">
+<section class="cta" id="invest" aria-label="Invest with us">
   <div class="marquee" aria-hidden="true">
     <div class="track">
-      <span>Let's create <em>together</em></span>
-      <span>Let's create <em>together</em></span>
-      <span>Let's create <em>together</em></span>
-      <span>Let's create <em>together</em></span>
+      <span>Invest with <em>us</em></span>
+      <span>Invest with <em>us</em></span>
+      <span>Invest with <em>us</em></span>
+      <span>Invest with <em>us</em></span>
     </div>
   </div>
-  <a class="pill" href="https://arquistudio.co/" target="_blank" rel="noopener">Start your project &rarr;</a>
+  <a class="pill" href="https://calendly.com/anna-arquistudio/30min" target="_blank" rel="noopener">Book a call &rarr;</a>
 </section>
 
 </main>
@@ -313,12 +305,12 @@
     <div class="top">
       <img src="logo-white.png" alt="A&amp;A STUDIOS">
       <div class="links label">
-        <a href="https://arquistudio.co/" target="_blank" rel="noopener">ARQUI STUDIO</a>
-        <a href="https://www.instagram.com/arquistudio.co/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.airbnb.com/rooms/1257587183745083776" target="_blank" rel="noopener">Le Mansion on Airbnb</a>
+        <a href="https://www.airbnb.com/rooms/1361251884354490223" target="_blank" rel="noopener">Coco Residence</a>
         <a href="https://calendly.com/anna-arquistudio/30min" target="_blank" rel="noopener">Book a call</a>
       </div>
     </div>
-    <p class="legal label">&copy; 2026 A&amp;A STUDIOS &nbsp;&middot;&nbsp; Bali based, working worldwide</p>
+    <p class="legal label">&copy; 2026 A&amp;A STUDIOS &nbsp;&middot;&nbsp; Seseh, Bali</p>
   </div>
 </footer>
 
@@ -348,7 +340,7 @@
     // Stagger the three cards only on desktop, where they sit side by side.
     if (window.matchMedia && matchMedia('(min-width: 861px)').matches) {
       document.querySelectorAll('.cards [data-reveal]').forEach(function (el, i) {
-        el.style.setProperty('--d', (i * 0.15) + 's');
+        el.style.setProperty('--d', (i * 0.1) + 's');
       });
     }
     // Each image triggers on its own position, once a good part of it is well inside the screen.
@@ -356,10 +348,10 @@
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
         var el = e.target;
-        setTimeout(function () { el.classList.add('in'); }, 30);
+        requestAnimationFrame(function () { el.classList.add('in'); });
         io.unobserve(el);
       });
-    }, { threshold: 0.35, rootMargin: '0px 0px -12% 0px' });
+    }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
     els.forEach(function (el) { el.classList.add('armed'); io.observe(el); });
   })();
 </script>
